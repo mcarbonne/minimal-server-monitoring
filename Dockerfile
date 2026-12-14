@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.27.4-bookworm AS buildstage
+FROM golang:1.27.5-bookworm AS buildstage
 
 WORKDIR /src
 COPY . /src/.
