@@ -7,8 +7,8 @@ require (
 	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/dustin/go-humanize v1.1.0
 	github.com/goccy/go-yaml v1.19.2
-	github.com/moby/sys/mountinfo v0.7.4
-	golang.org/x/sys v0.50.0
+	github.com/moby/sys/mountinfo v0.8.0
+	golang.org/x/sys v0.51.0
 	gotest.tools/v3 v3.5.2
 )
 
